@@ -1,0 +1,10 @@
+{
+  "skills": [
+    { "name": "HTML", "icon": "html.jpg", "color": "#000" },
+    { "name": "CSS", "icon": "css.jpg", "color": "#000" },
+    { "name": "JavaScript", "icon": "javascript.webp", "color": "#000" },
+    { "name": "React", "icon": "react.png", "color": "#000" },
+    { "name": "Python", "icon": "python.png", "color": "#000" }
+    
+  ]
+}

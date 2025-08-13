@@ -1,0 +1,6 @@
+[
+  { "title": "Simple E-comm Website", "image": "../assets/webb.png" },
+  { "title": "Portfolio Using React", "image": "../assets/portimg.png" },
+  { "title": "Simple Calculator", "image": "../assets/ca.png" },
+  { "title": "Todo-List", "image": "../assets/todo.png" }
+]
